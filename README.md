@@ -14,11 +14,11 @@ Assistente Comercial na **Natural Gurt**, indústria de laticínios em Alagoinha
 
 | Projeto | O que é | Minha participação |
 | :-- | :-- | :-- |
-| **Lumo** | Painel de indicadores comerciais, em Django e PostgreSQL | Criação do sistema |
+| [**Lumo**](https://github.com/Heb-ert/lumo-vitrine) | Painel de indicadores comerciais, em Django e PostgreSQL | Criação do sistema |
 | [**EstokNG**](https://github.com/Heb-ert/estokng-vitrine) | Controle de estoque externo para promotores de loja | Consultoria e deploy em VPS |
 | **SQL BI** | Importação de planilhas CSV para o SQL Server, com painel em Power BI | Criação do projeto, já encerrado |
 
-A vitrine usa somente dados fictícios. O código dos sistemas é privado.
+As vitrines usam somente dados fictícios. O código dos sistemas é privado.
 
 ## Experiência
 
