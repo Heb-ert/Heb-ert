@@ -9,11 +9,11 @@ Assistente Comercial na **Natural Gurt**, indústria de laticínios em Alagoinha
 
 ## Projetos em destaque
 
-<a href="https://heb-ert.github.io/lumo-vitrine/"><img src="assets/projeto-lumo.png" width="400" alt="Abrir a demonstração do Lumo"></a> <a href="https://heb-ert.github.io/estokng-vitrine/"><img src="assets/projeto-estokng.png" width="400" alt="Abrir a demonstração do EstokNG"></a> <a href="https://heb-ert.github.io/frota-bi-vitrine/"><img src="assets/projeto-frota.png" width="400" alt="Abrir a demonstração do Portfólio de BI · Gestão de Frota"></a>
+<a href="https://heb-ert.github.io/lumo-vitrine/"><img src="assets/projeto-lumo.png" width="400" alt="Abrir a demonstração do Lumo"></a> <a href="https://heb-ert.github.io/estokng-vitrine/"><img src="assets/projeto-estokng.png" width="400" alt="Abrir a demonstração do EstokNG"></a> <a href="https://heb-ert.github.io/frota-bi-vitrine/"><img src="assets/projeto-frota.png" width="400" alt="Abrir a demonstração do Velo · Gestão de frota"></a>
 
 - **Lumo** ([demonstração](https://heb-ert.github.io/lumo-vitrine/) · [repositório](https://github.com/Heb-ert/lumo-vitrine)): painel de metas, clientes, trocas e mix de produtos, em Django e PostgreSQL. **Criei o sistema.**
 - **EstokNG** ([demonstração](https://heb-ert.github.io/estokng-vitrine/) · [repositório](https://github.com/Heb-ert/estokng-vitrine)): visitas, contagem e validade para promotores de loja. **Faço consultoria e o deploy em VPS.**
-- **Portfólio de BI · Gestão de Frota** ([demonstração](https://heb-ert.github.io/frota-bi-vitrine/) · [repositório](https://github.com/Heb-ert/frota-bi-vitrine)): painéis de diesel, pneus, multas, checklist e documentos, com metas e alertas (dados fictícios).
+- **Velo · Gestão de frota** ([demonstração](https://heb-ert.github.io/frota-bi-vitrine/) · [repositório](https://github.com/Heb-ert/frota-bi-vitrine)): painéis de diesel, pneus, multas, checklist e documentos, com metas e alertas (dados fictícios).
 - **SQL BI** (encerrado): importação de planilhas CSV para o SQL Server, com painel em Power BI. **Criei o projeto.**
 
 As vitrines usam somente dados fictícios. O código dos sistemas é privado.
